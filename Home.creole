@@ -1,3 +1,5 @@
+Fork from https://gist.github.com/gnuanu/252fd406f48f7da2c1c7
+
 === Prerequisites
 
 Hello World with - JNI - Android Library
